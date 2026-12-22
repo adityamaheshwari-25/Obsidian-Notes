@@ -76,3 +76,30 @@ We also have a DestinationRule actually!
 <img width="1843" height="912" alt="image" src="https://github.com/user-attachments/assets/5ca72546-e234-4248-a310-3a30aacb4457" />
 
 
+---
+
+### Kaili
+
+Kiali is the web-based observability and management console for an Istio service mesh, letting you visualize live traffic topology, check service health, and inspect or validate Istio configuration. It usually runs as an Istio add-on (or via the Kiali Operator) on Kubernetes and acts as the human-friendly UI on top of the mesh's telemetry.
+
+Key Capabilities
+
+• Traffic & topology graphs: Infers service-to-service communication from telemetry and offers views such as App, Versioned App, Workload, and Service graphs (plus traffic-flow animations and edge metrics).
+• Health & troubleshooting: Highlights error rates, failing edges, and workload/service health at a glance so you can spot broken hops fast.
+• Config editing & validation: Lets you inspect and edit Istio custom resource YAML, catch misconfigurations, and use guided wizards (for example, traffic shifting).
+• Observability integrations: Pulls metrics from Prometheus, links out to Grafana for deeper dashboards, and pairs with Jaeger for end-to-end distributed tracing.
+
+Common Usage Examples
+
+• Canary rollouts & traffic shifting: Use Kiali's traffic-shifting wizard to split a small percentage of requests to v2 of a service, then watch error rates and latency on the graph edge before moving to 100%.
+• Pinpointing 5xx spikes: Open a namespace graph, filter for errors, click the red edge or node, and jump to logs, metrics, or a Jaeger trace to see whether a retry storm, timeout, or misrouted VirtualService is to blame.
+• Auditing mesh configs: Check Istio config validations after applying routing or security changes to catch conflicting rules or missing sidecars early.
+
+Closest Equivalents & Related Terms
+
+Kiali doesn't really have a direct 1:1 drop-in twin for Istio's own config wizards and validations, so people usually talk about adjacent tools instead:
+• Mesh UIs / dashboards: Cilium Hubble (eBPF-based network/service map for Cilium) or Linkerd Viz (the dashboard/metrics add-on for Linkerd)—similar mental model, different service mesh/data plane.
+• Underlying telemetry stack: Prometheus (metrics), Grafana (general dashboards), and Jaeger (tracing), which Kiali complements rather than replaces.
+For setup details and add-on manifests, see the Istio Kiali integration docs or the Kiali official site.
+
+
