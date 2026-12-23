@@ -102,4 +102,18 @@ Kiali doesn't really have a direct 1:1 drop-in twin for Istio's own config wizar
 • Underlying telemetry stack: Prometheus (metrics), Grafana (general dashboards), and Jaeger (tracing), which Kiali complements rather than replaces.
 For setup details and add-on manifests, see the Istio Kiali integration docs or the Kiali official site.
 
+---
+
+#### Example Flow
+If a user visits https://example.com:
+1. The request hits the Istio Ingress Gateway load balancer on port 443.
+2. The Gateway verifies the SSL certificate and accepts the connection.
+3. The attached VirtualService sees the /orders path and routes the request to the orders-service.
+4. The orders-service Envoy sidecar receives the traffic and forwards it to your app.
+
+---
+
+Traffic rules in conjunction of virtual services help in the complex traffic management policies.
+
+
 
