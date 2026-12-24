@@ -73,6 +73,22 @@ for new tag:
 - you can have a more flexible and scalable kinda folder as you want...like this, this is one of the example, 
 <img width="415" height="530" alt="image" src="https://github.com/user-attachments/assets/56e57540-270a-4305-a7c6-f80f6f47949e" />
 
+- Components: Components are just reusable blocks of Kubernetes Config, that's it. Like you have reusable components in the React right, the same way. Like a reusable block of code.
+<img width="877" height="202" alt="image" src="https://github.com/user-attachments/assets/2c8eea70-3b97-48c1-9b4e-f76a9f4e246f" />
+
+- <img width="938" height="396" alt="image" src="https://github.com/user-attachments/assets/6f6c267d-3a70-44cf-83bc-d8ee8d64c099" />
+Just importing the respective components.
+
+- Folder structure of Kustomize with component:
+<img width="934" height="443" alt="image" src="https://github.com/user-attachments/assets/ae8011c1-b792-492c-8e41-6bdd34c0a398" />
+
+- <img width="930" height="467" alt="image" src="https://github.com/user-attachments/assets/e3bd69b5-2f2a-438d-b19d-ece8301284d6" />
+
+<img width="907" height="446" alt="image" src="https://github.com/user-attachments/assets/9d696e8f-40d6-4fc2-8948-7fd082f67d70" />
+
+---
+
+
 
 
   
