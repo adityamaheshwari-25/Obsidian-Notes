@@ -56,6 +56,23 @@ for new tag:
 
 - <img width="898" height="461" alt="image" src="https://github.com/user-attachments/assets/56e1de81-6a63-4d7f-8509-435820ad6d22" />
 
+- <img width="926" height="451" alt="image" src="https://github.com/user-attachments/assets/9697c4ea-ff93-490d-b842-ffcbc448a55f" />
+
+- <img width="905" height="466" alt="image" src="https://github.com/user-attachments/assets/a2d1dd38-812e-4438-910f-a5d362cdef71" />
+
+- <img width="913" height="492" alt="image" src="https://github.com/user-attachments/assets/cf64221f-9a63-45c1-9b50-7b6e34deae6e" />
+
+- Kustomization project file structure with the base, overlays(patches basically)
+<img width="924" height="449" alt="image" src="https://github.com/user-attachments/assets/365d3d57-87d0-4740-82f4-d5f55561cb50" />
+
+- Its just the matter of providing patches on the per environment basis now.
+<img width="959" height="482" alt="image" src="https://github.com/user-attachments/assets/dbf70f39-059c-41b4-988f-4fb38208225e" />
+
+- and as you can see you can have other k8s config files per environment basis...
+
+- you can have a more flexible and scalable kinda folder as you want...like this, this is one of the example, 
+<img width="415" height="530" alt="image" src="https://github.com/user-attachments/assets/56e57540-270a-4305-a7c6-f80f6f47949e" />
+
 
 
   
