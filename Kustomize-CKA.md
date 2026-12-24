@@ -26,4 +26,36 @@
 - Much better way of handling Multiple directories now, like having kustomization.yaml file in every sub folder and then simply adding the subfolder in the main/root kustomization.yaml file, simple as that.
 - Tranformers: Through this we can basically modify the Kubernetes config.
 
+Transformers in Kustomize are built-in rules or custom plugins that automatically modify Kubernetes YAML manifests during kustomize build, eliminating the need to manually edit base files across different environments. Common built-in transformers let you apply broad, cross-resource changes like setting a shared namespace, adding labels or commonAnnotations, attaching a namePrefix or nameSuffix, updating container images and tags, or adjusting replicas counts—making them distinct from patches, which target specific fields on individual resources. In practice, teams keep a clean base/ configuration and layer environment-specific overlays (such as dev or prod) on top, where transformers execute in a fixed sequential order so changes stack predictably; for advanced needs beyond standard fields, Kustomize also supports custom transformer configurations (fieldSpec) and KRM function plugins.
+
+- <img width="816" height="371" alt="image" src="https://github.com/user-attachments/assets/eb18c959-da16-4987-a693-38b10f204ca0" />
+
+- An image transformer in Kustomize is a built-in configuration feature defined under the images field in kustomization.yaml that lets you update container image names and tags across Kubernetes manifests without manually editing the original resource files. It scans all manifests for containers matching the target image specified by the name property—which refers strictly to the image name rather than the container name—and swaps it using newName (e.g., changing nginx to haproxy), updates its version with newTag (e.g., setting 2.4), or combines both fields to produce an updated reference like haproxy:2.4. This ensures consistent, automated image updates across different deployment environments while keeping base YAML files untouched.
+<img width="933" height="460" alt="image" src="https://github.com/user-attachments/assets/9705c424-1e76-421f-b6a9-b6ccc9abf5c0" />
+
+for new tag:
+<img width="933" height="460" alt="image" src="https://github.com/user-attachments/assets/d17278d2-5328-4d76-baa0-387a905fd62a" />
+
+<img width="919" height="440" alt="image" src="https://github.com/user-attachments/assets/37636361-edac-459f-af3f-9fba109236d6" />
+
+- Patches in Kustomize
+<img width="851" height="475" alt="image" src="https://github.com/user-attachments/assets/2ccf01ec-daf2-46ff-80bb-d470ac6a6df9" />
+
+- Common transformers are usually used across the board, while the patches are used for specific elements or files....it's understood by the name itself "patch".
+
+- <img width="917" height="455" alt="image" src="https://github.com/user-attachments/assets/8760251c-ffeb-44ca-adb6-ee2d61e30ab0" />
+
+- There are actually two types of patches:
+<img width="845" height="416" alt="image" src="https://github.com/user-attachments/assets/94d9a638-2be9-43f2-998d-5244b80e668e" />
+
+- <img width="947" height="421" alt="image" src="https://github.com/user-attachments/assets/12dbd6c9-c78f-4afc-b11c-372321da4bd2" />
+
+- <img width="905" height="423" alt="image" src="https://github.com/user-attachments/assets/7c865c6e-b7f3-4605-84c3-9adaf52cf9bd" />
+
+- <img width="912" height="460" alt="image" src="https://github.com/user-attachments/assets/401cf9b6-cb12-4db6-8b7f-601517d837b6" />
+
+- <img width="898" height="461" alt="image" src="https://github.com/user-attachments/assets/56e1de81-6a63-4d7f-8509-435820ad6d22" />
+
+
+
   
